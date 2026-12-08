@@ -416,7 +416,7 @@ export default function Home() {
             
             {/* Windows Download Card */}
             <a 
-              href="https://github.com/Kikemm11/clippy/releases/download/2.0.0/Clippy_Setup_2.0.0_x64.exe" 
+              href="https://github.com/Kikemm11/clippy/releases/download/2.0.1/Clippy_Setup_2.0.1_x64.exe" 
               target="_blank" 
               rel="noopener noreferrer"
               onClick={() => trackEvent('download_file', 'Downloads', 'Windows Setup Exe')}
@@ -433,7 +433,7 @@ export default function Home() {
                 Compatible con Windows 10 / 11 (64-bit) 
               </p>
               <p className="text-xs text-[#594138] group-hover:text-gray-300 mb-6">
-                Versión 2.0.0 
+                Versión 2.0.1 
               </p>
 
               <div className="w-full py-3 px-4 bg-[#D95C1E] text-white rounded-xl font-semibold text-sm shadow-md group-hover:bg-[#c24f17] transition-colors flex items-center justify-center gap-2">
@@ -446,7 +446,7 @@ export default function Home() {
 
             {/* Linux Download Card */}
             <a 
-              href="https://github.com/Kikemm11/clippy/releases/download/2.0.0/clippy_2.0.0_amd64.deb" 
+              href="https://github.com/Kikemm11/clippy/releases/download/2.0.1/clippy_2.0.1_amd64.deb" 
               target="_blank" 
               rel="noopener noreferrer"
               onClick={() => trackEvent('download_file', 'Downloads', 'Linux Deb Package')}
@@ -463,7 +463,7 @@ export default function Home() {
                 Paquete .deb para Ubuntu, Debian y derivados
               </p>
               <p className="text-xs text-[#594138] group-hover:text-gray-300 mb-6">
-                Versión 2.0.0 
+                Versión 2.0.1 
               </p>
 
               <div className="w-full py-3 px-4 bg-[#D95C1E] text-white rounded-xl font-semibold text-sm shadow-md group-hover:bg-[#c24f17] transition-colors flex items-center justify-center gap-2">
